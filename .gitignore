@@ -1,0 +1,11 @@
+venv/
+env/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+efficient_frontier.html
+correlation_matrix.html
+risk_contribution.html
+.DS_Store
+.vscode/
